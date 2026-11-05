@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sephora diaz</title>
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/courses.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/ladybug-leaf.svg" alt="siteLogo" width="512" height="512">
+        <span>Sephora's Site</span>
+        <button id="ham-btn" class="hamburguer"></button>
+    </header>
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li class="current"><a href="#">Home</a></li>
+            <li><a href="#">Chamber Project</a></li>
+            <li><a href="#">Final project</a></li>
+        </ul>
+
+    </nav>
+    <main>
+        <h1>Home</h1>
+        <div class="cards">
+            <div class="card1">
+                <h2>About me</h2>
+                <p>Hi! I'm Sephora, and I'm someone who genuinely enjoys learning, exploring new ideas, and having meaningful conversations. I'm naturally curious, open-minded, and creative, and I love discovering different perspectives, especially when they challenge the way I see things.
+                    I'm particularly interested in music, movies, culture, psychology, and social and political issues. I enjoy discussing different viewpoints, exchanging ideas, and learning about things I might not have considered before. I also appreciate conversations about everyday experiences because I believe even the simplest topics can lead to interesting discussions.
+                    it comes to my personality, I'd describe myself as thoughtful, observant, independent, and a good listener. I enjoy making people feel comfortable enough to express themselves, and I find it rewarding when a conversation helps people open up and share more of who they are. Although I can be a little reserved at first, I become much more expressive when I'm comfortable and sharing common interests with others.
+                    I'm also someone who enjoys creativity, problem-solving, and learning new skills. I like exploring different fields, experimenting with new ideas, and challenging myself to understand the world a little better.
+                    Ultimately, I'd say I'm a curious person who values personal growth, meaningful connections, and the freedom to think independently.</p>
+            </div>
+            <div class="card2">
+                <h2>Student photo</h2>
+                <img src="images/profile photo.jpg" alt="student-photo" >
+            </div>
+        </div>
+
+
+
+        <div id="courses" class="courseList">
+            <h2>Web Certificate Courses</h2>
+            
+            <div class="course-filters">
+                <button id="all">All Courses</button>
+                <button id="wdd">WDD Courses</button>
+                <button id="cse">CSE Courses</button>
+            </div>
+            
+            <p id="credit-total" class="totalCredit"></p>
+            
+            <div id="course-container" class="courseContainer"></div>
+        
+        </div>
+
+
+    </main>
+    <footer>
+        <div class="social">
+            <a href="https://www.facebook.com/" target="_blank"><img src="images/facebook.svg" alt=" facebook" height="16" width="16"></a>
+            <a href="https://github.com/" target="_blank"><img src="images/github.svg" alt="github" height="16" width="16"></a>
+            <a href="https://www.instagram.com/?hl=es-la" target="_blank"><img src="images/instagram.svg" alt="instagram" height="16" width="16"></a>
+            <a href="https://www.linkedin.com/nhome/?trk=" target="_blank"><img src="images/linkedin.svg" alt="linkedin" height="16" width="16"></a>
+
+        </div>
+            <p> &copy; <span id="currentyear"></span> | Sephora Diaz </p>
+
+            <p id="lastModified">
+                Last modified:
+            </p>
+    </footer>
+    
+</body>
+</html>
