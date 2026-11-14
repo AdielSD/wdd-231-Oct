@@ -1,0 +1,66 @@
+[
+  {
+    "image": "images/andesCafe.webp",
+    "name": "Andes Café",
+    "tagline": "Specialty coffee and freshly baked treats in the heart of the community.",
+    "email": "hello@andescafe.example",
+    "phone": "+51 999 000 001",
+    "website": "https://andescafe.example"
+  },
+  {
+    "image": "images/limatambo-print-studio.webp",
+    "name": "Limatambo Print Studio",
+    "tagline": "Creative printing, branding, and design solutions for growing businesses.",
+    "email": "contact@limatamboprint.example",
+    "phone": "+51 999 000 002",
+    "website": "https://limatamboprint.example"
+  },
+  {
+    "image": "images/verde-vivo.webp",
+    "name": "Verde Vivo",
+    "tagline": "Plants, flowers, and thoughtful gifts for homes and offices.",
+    "email": "info@verdevivo.example",
+    "phone": "+51 999 000 003",
+    "website": "https://verdevivo.example"
+  },
+  {
+    "image": "images/soluciones-digitales.webp",
+    "name": "Soluciones Digitales",
+    "tagline": "Practical technology and digital services for local entrepreneurs.",
+    "email": "team@solucionesdigitales.example",
+    "phone": "+51 999 000 004",
+    "website": "https://solucionesdigitales.example"
+  },
+  {
+    "image": "images/taller-norte.webp",
+    "name": "Taller Norte",
+    "tagline": "Reliable maintenance and repair services with a personal touch.",
+    "email": "service@tallernorte.example",
+    "phone": "+51 999 000 005",
+    "website": "https://tallernorte.example"
+  },
+  {
+    "image": "images/estudioArco.webp",
+    "name": "Estudio Arco",
+    "tagline": "Architecture and interior design for residential and commercial spaces.",
+    "email": "studio@estudioarco.example",
+    "phone": "+51 999 000 006",
+    "website": "https://estudioarco.example"
+  },
+  {
+    "image": "images/mercadoRaiz.webp",
+    "name": "Mercado Raíz",
+    "tagline": "Everyday groceries and locally sourced products for neighborhood families.",
+    "email": "hola@mercadoraiz.example",
+    "phone": "+51 999 000 007",
+    "website": "https://mercadoraiz.example"
+  },
+  {
+    "image": "images/centro-bienestar.webp",
+    "name": "Centro Bienestar",
+    "tagline": "Wellness services focused on helping people feel their best.",
+    "email": "citas@centrobienestar.example",
+    "phone": "+51 999 000 008",
+    "website": "https://centrobienestar.example"
+  }
+]
