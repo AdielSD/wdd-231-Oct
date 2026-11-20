@@ -40,8 +40,22 @@
   padding: 0;
 }
 
+main {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    
+}
+
 html {
   scroll-behavior: smooth;
+  width: 100%;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    min-width: 320px;
 }
 
 body {
@@ -131,6 +145,11 @@ header span {
 }
 
 /*--------------NAVIGATOR--------------*/
+
+li.current { 
+    border-bottom: 2px solid var(--color-focus);
+}
+
 .hamburguer{
 cursor: pointer;
 color: var(--text-inverse);
@@ -174,8 +193,8 @@ font-size: 2rem;
     background-color: var(--bg-primary);
 }
 .navigation a:hover {
-    background-color: var(--color-accent);
-    color: var(--text-inverse);
+    background-color: var(--color-focus);
+    color: var(--text-primary);
 }
 
 h1 {

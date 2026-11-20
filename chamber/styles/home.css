@@ -21,7 +21,7 @@
   /* Text colors */
   --text-primary: #263238;
   --text-secondary: #52616B;
-  --text-inverse: #FFFFFF;
+  --text-inverse: #FFFFFF;  
 
   /* Utility colors */
   --color-border: #D8D2C8;
@@ -42,6 +42,13 @@
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
+}
+
+main {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
 }
 
 body {
@@ -49,6 +56,11 @@ body {
   background-color: var(--color-background);
   color: var(--text-primary);
   line-height: 1.6;
+}
+body {
+    margin: 0;
+    width: 100%;
+    min-width: 320px;
 }
 
 /* 3. IMAGES */
@@ -131,6 +143,10 @@ header span {
 }
 
 /*--------------NAVIGATOR--------------*/
+li.current { 
+    border-bottom: 2px solid var(--color-focus);
+}
+
 .hamburguer{
 cursor: pointer;
 color: var(--text-inverse);
@@ -174,8 +190,9 @@ font-size: 2rem;
     background-color: var(--bg-primary);
 }
 .navigation a:hover {
-    background-color: var(--color-accent);
-    color: var(--text-inverse);
+    background-color: var(--color-focus);
+    color: var(--text-primary);
+    transition: 0.3s;
 }
 
 h1 {
@@ -204,6 +221,7 @@ h1 {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 1.5rem;
     padding-block: 2rem;
+    padding:1rem;
 }
 
 .business-card {
@@ -222,6 +240,7 @@ h1 {
     box-shadow: 0 8px 20px rgb(2 43 73 / 12%);
 }
 
+
 .business-card img {
     width: 100%;
     display: block;
@@ -230,10 +249,12 @@ h1 {
     background-color: var(--color-background);
 }
 
+
 .business-card h2 {
     margin: 1.25rem 1.25rem 0.5rem;
     color: var(--color-primary);
     font-size: 1.25rem;
+    align-items: center;
 }
 
 .business-card p {
@@ -273,6 +294,39 @@ h1 {
 
 .business-directory {
     min-height: 1100px;
+}
+
+.call-to-action {
+    padding: 14px;
+    border-radius: 16px;
+    background-color: var(--color-focus);
+    align-self: center;
+}
+
+.call-to-action:hover {
+    background: var(--color-accent);
+    transition: 0.3s;
+}
+
+.banner {
+    padding-bottom: 1rem;
+}
+
+/*--------UPCOMING-------*/
+span {
+    padding: 1rem;
+    text-align: center;
+}
+
+.cmt{
+    align-self: center;
+    padding: 2rem;
+    
+}
+
+.upcoming h2 {
+    padding: 1rem;
+    justify-self: center;
 }
 
 /*-------FOOTER--------*/

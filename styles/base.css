@@ -67,6 +67,7 @@
 *{  
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1200px;
     
 }
 
@@ -116,6 +117,7 @@ header span {
     color: var(--text-primary);
 }
 /*--------------------NAVIGATOR---------------------*/
+ 
 
 .hamburguer{
 cursor: pointer;
