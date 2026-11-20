@@ -2,6 +2,7 @@
 const navButton = document.querySelector("#ham-btn");
 const navLinks = document.querySelector("#navBar");
 const cardsContainer = document.querySelector("#cards");
+const lastModified = document.lastModified;
 
 navButton.addEventListener("click", () => {
     navButton.classList.toggle("show");
@@ -11,48 +12,76 @@ navButton.addEventListener("click", () => {
 const currentYear = new Date().getFullYear();
 document.querySelector("#currentyear").textContent = currentYear;
 
-const lastModified = document.lastModified;
-document.querySelector("#lastModified").textContent += lastModified;
+document.querySelector("#lastModified").textContent =
+    `Last modified: ${lastModified}`;
+
 
 async function getData() {
-    const response = await fetch("scripts/data.json");
-    const businesses = await response.json();
+    cardsContainer.classList.add("loading");
 
-    businesses.forEach((business) => {
-        const card = document.createElement("article");
-        card.classList.add("business-card");
+    try {
+        const response = await fetch("scripts/data.json");
 
-        const image = document.createElement("img");
-        image.src = business.image;
-        image.alt = business.name;
+        if (!response.ok) {
+            throw new Error("Could not load business data");
+        }
 
-        const name = document.createElement("h2");
-        name.textContent = business.name;
+        const businesses = await response.json();
+        const fragment = document.createDocumentFragment();
 
-        const tagline = document.createElement("p");
-        tagline.textContent = business.tagline;
+        businesses.slice(5).forEach((business, index) => {
+            const card = document.createElement("article");
+            card.classList.add("business-card");
 
-        const email = document.createElement("p");
-        email.textContent = business.email;
+            const image = document.createElement("img");
+            image.src = business.image;
+            image.alt = business.name;
+            image.width = 410;
+            image.height = 231;
 
-        const phone = document.createElement("p");
-        phone.textContent = business.phone;
+            image.fetchPriority = index === 0 ? "high" : "auto";
+            image.loading = index === 0 ? "eager" : "lazy";
+        
 
-        const website = document.createElement("a");
-        website.href = business.website;
-        website.textContent = "Visit Website";
-        website.target = "_blank";
-        website.rel = "noopener noreferrer";
+            const name = document.createElement("h2");
+            name.textContent = business.name;
 
-        card.appendChild(image);
-        card.appendChild(name);
-        card.appendChild(tagline);
-        card.appendChild(email);
-        card.appendChild(phone);
-        card.appendChild(website);
+            const tagline = document.createElement("p");
+            tagline.textContent = business.tagline;
 
-        cardsContainer.appendChild(card);
-    });
+            const email = document.createElement("p");
+            email.textContent = business.email;
+
+            const phone = document.createElement("p");
+            phone.textContent = business.phone;
+
+            const website = document.createElement("a");
+            website.href = business.website;
+            website.textContent = "Visit Website";
+            website.target = "_blank";
+            website.rel = "noopener noreferrer";
+
+            card.append(
+                image,
+                name,
+                tagline,
+                email,
+                phone,
+                website
+            );
+
+            fragment.appendChild(card);
+        });
+
+        cardsContainer.appendChild(fragment);
+
+    } catch (error) {
+        console.error("Error loading businesses:", error);
+
+    } finally {
+        cardsContainer.classList.remove("loading");
+    }
 }
 
 getData();
+

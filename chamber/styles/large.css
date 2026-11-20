@@ -8,7 +8,8 @@
         padding: 1rem;
     }
 
-    header ul, li {
+    header ul, 
+    header li {
         padding: 1rem;
         gap: 1.5rem; 
 
@@ -44,21 +45,23 @@
         color: var(--text-inverse);
         flex-direction: row;
         justify-content: space-between;
-        align-items: center;
+        align-items: flex-start;
     }
+
+
     footer p,
-h3{
-    color: var(--text-inverse);
-}
+    h3{
+    color: var(--text-inverse);}
+    
+    
+    .contact-info {
+    padding: 1.5rem;}
 
-.contact-info {
-    padding: 1.5rem;
-}
-.contact-info a{
-    color: var(--text-inverse);
-}
-
-.contact-info a:hover {
+    .contact-info a{
+    color: var(--text-inverse);}
+    
+    
+    .contact-info a:hover {
     color: var(--color-focus);
 }
 

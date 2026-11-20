@@ -1,0 +1,68 @@
+@media screen and (min-width: 768px) {
+
+    .hamburguer {
+        display: none;
+    }
+
+    span {
+        padding: 1rem;
+    }
+
+    header ul, 
+    header li {
+        padding: 1rem;
+        gap: 1.5rem; 
+
+    }
+
+    
+
+     header {
+
+        display: flex;
+        justify-content:space-between;
+        align-self: center;
+
+     }
+
+     nav a {
+        border-radius: 5px;
+        transition-duration: 5ms;
+     }
+
+       
+    .navigation{
+        display: block;
+
+    }  
+
+    .navigation ul {
+        display: flex;
+    }
+    
+    footer {
+        background-color: var(--color-dark);
+        color: var(--text-inverse);
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+
+    footer p,
+    h3{
+    color: var(--text-inverse);}
+    
+    
+    .contact-info {
+    padding: 1.5rem;}
+
+    .contact-info a{
+    color: var(--text-inverse);}
+    
+    
+    .contact-info a:hover {
+    color: var(--color-focus);
+}
+
+}

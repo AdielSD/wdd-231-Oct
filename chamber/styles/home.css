@@ -1,0 +1,336 @@
+
+/* =========================================
+   LIMATAMBO CENTRAL BUSINESS HUB
+   HOME STYLESHEET
+========================================= */
+
+/* 1. COLOR SYSTEM */
+
+:root {
+  /* Brand colors */
+  --color-primary: #022B49;
+  --color-secondary: #D99A32;
+  --color-tertiary: #A64B35;
+  --color-accent: #89936A;
+
+  /* Background colors */
+  --color-background: #F5EEE4;
+  --color-surface: #FFFFFF;
+  --color-dark: #263238;
+
+  /* Text colors */
+  --text-primary: #263238;
+  --text-secondary: #52616B;
+  --text-inverse: #FFFFFF;
+
+  /* Utility colors */
+  --color-border: #D8D2C8;
+  --color-focus: #D99A32;
+
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+/* 2. GLOBAL RESET */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+/* 3. IMAGES */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 4. HEADINGS */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  line-height: 1.2;
+}
+
+/* 5. LINKS */
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--color-tertiary);
+}
+
+/* 6. BUTTONS */
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* 7. GENERAL LAYOUT */
+
+.container {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+}
+
+
+/*--------------HEADER--------------*/
+
+header {
+  background-color: var(--color-primary);
+  
+   display: grid;
+    grid-template-columns: 1fr 44px;
+    grid-column: span;
+    padding: 5px 10px;
+    align-items: center;
+    border-bottom: solid 1px #ddd;
+    column-gap: 8px;
+}
+.navigation {
+    grid-column: 1 / -1;
+}
+header img{
+    display: block;
+    
+    padding-bottom: 5px;
+}
+
+header span {
+    font-size: 1.2rem;
+    color: var(--text-inverse);
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+}
+
+/*--------------NAVIGATOR--------------*/
+.hamburguer{
+cursor: pointer;
+color: var(--text-inverse);
+border: none;
+background: none;
+}
+
+.hamburguer::before{
+content: "\2630";
+font-size: 2rem;
+}
+
+.hamburguer.show::before{
+content: "\00D7";
+font-size: 2rem;
+}
+
+.navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.navigation a {
+    display: block;
+    background-color: var(--color-primary);
+    padding: .8rem 10px;
+    text-decoration: none;
+    color: var(--text-inverse);
+    border-bottom: solid 1px var(--color-primary);
+    width: 100%;
+}
+.navigation {
+    display: none;
+}
+.navigation.show {
+    display: block;
+}
+.navigation li.current {
+    background-color: var(--bg-primary);
+}
+.navigation a:hover {
+    background-color: var(--color-accent);
+    color: var(--text-inverse);
+}
+
+h1 {
+    padding: 0;
+    gap: 0;
+    color: var(--text-primary);
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    gap: 0;
+    
+}
+
+h1 {
+    text-align: center;
+    padding: 2rem;
+}
+/*----------CARDS----------*/
+
+
+#cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.5rem;
+    padding-block: 2rem;
+}
+
+.business-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgb(2 43 73 / 8%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.business-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(2 43 73 / 12%);
+}
+
+.business-card img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 16 / 8;
+    object-fit: cover;
+    background-color: var(--color-background);
+}
+
+.business-card h2 {
+    margin: 1.25rem 1.25rem 0.5rem;
+    color: var(--color-primary);
+    font-size: 1.25rem;
+}
+
+.business-card p {
+    margin: 0.35rem 1.25rem;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.business-card p:nth-of-type(1) {
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+    line-height: 1.5;
+}
+
+.business-card a {
+    display: block;
+    margin: auto 1.25rem 1.25rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--color-primary);
+    color: var(--text-inverse);
+    text-align: center;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.business-card a:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.business-card a:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.business-directory {
+    min-height: 1100px;
+}
+
+/*-------FOOTER--------*/
+
+footer {
+    background-color: var(--color-border);
+    display: flex;
+    flex-direction: column; 
+    align-items: stretch;
+    padding: 2rem;
+    gap: 1.5rem;
+
+}
+
+.contact-info,.copyright {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+
+
+.social {
+    display: flex;
+    justify-content: center;
+    column-gap: 8px;
+
+}
+
+.social > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: .5rem;
+    
+    
+
+}
+
+.social img {
+    width: 40px;
+    height: 40px;
+    display: block;
+    
+}
+
+.social > a:hover {
+    background-color: var(--color-focus);
+    border-radius: 5px;
+    
+}
+.social > a:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+.copyright {
+    align-self: center;
+    padding: 1.5rem;
+}
+

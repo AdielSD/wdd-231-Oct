@@ -3,12 +3,13 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Directory | Limatambo Central Business Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Home | Limatambo Central Business Hub</title>
 
     <link rel="stylesheet" href="styles/normalize.css">
-    <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/home-large.css">
+ 
 
     <!---------- FAV ICON ---------->
 
@@ -20,17 +21,26 @@
     <link rel="manifest" href="images/site.webmanifest" />
 
     <!------------ META TAGS -------------->
-    <meta property="og:title" content="Business Directory | Limatambo Central Business Hub">
+    
+    <meta property="og:title" content="Home | Limatambo Central Business Hub">
     <meta property="og:description"
-        content="Explore local businesses, discover services, and connect with entrepreneurs through the Limatambo Central Business Hub.">
-    <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY-NAME/">
+    content="Discover local businesses, explore services, and connect with entrepreneurs in the Limatambo community of Lima, Peru.">
+    <meta property="og:url" content="https://adielsd.github.io/wdd-231-Oct/chamber/">
     <meta property="og:locale" content="en_US">
-    <meta property="og:image" content="https://YOUR-IMAGE-URL">
+    <meta property="og:image" content="https://adielsd.github.io/wdd-231-Oct/chamber/images/og-image.jpg">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Limatambo Central Business Hub">
 
+    <meta
+    name="description"
+    content="Discover local businesses, explore services, and connect with entrepreneurs in the Limatambo community of Lima, Peru."
+>
+
+
     <script src="scripts/functional.js" defer></script>
    
+   
+
 
 </head>
 
@@ -51,8 +61,8 @@
 
           <nav id="navBar" class="navigation">
              <ul>
-                <li class="current"><a href="#">Home</a></li>
-                <li><a href="#">Directory</a></li>
+                <li class="current"><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
                 <li><a href="#">Join</a></li>
                 <li><a href="#">Discover</a></li>
             </ul>
@@ -62,11 +72,42 @@
     </header>
   
     <main>
-        <h1> Directory </h1>
 
-        <section id="cards" class="cards"></section>
+        <img
+        src="images/banner1.webp"
+        srcset="
+        images/banner-mobile1.webp 800w,
+        images/banner1.webp 1600w"
+        
+        sizes="(max-width: 600px) 100vw, 1600px"
+        alt="Lima's Main Square"
+        width="1600"
+        height="470"
+        fetchpriority="high">
+
+        <button class="call-to-action" id="CTA"> im here</button>
+
+        <h1>Welcome to Limatambo Central Business Hub</h1>
+
+        <section class="weather">
+            <div class="current"></div>
+            <div class="forecast"></div>
+        </section>
+
+        <section class="upcoming">
+
+            <h2>Upcoming events</h2>
+
+        </section>
 
 
+        <section class="business-directory">
+            <div id="cards"></div>
+        </section>
+
+    
+       
+        
     </main>
     <footer>
 

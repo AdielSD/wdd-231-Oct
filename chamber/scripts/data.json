@@ -1,6 +1,6 @@
 [
   {
-    "image": "images/andesCafe.webp",
+    "image": "images/optimized/andesCafe.webp",
     "name": "Andes Café",
     "tagline": "Specialty coffee and freshly baked treats in the heart of the community.",
     "email": "hello@andescafe.example",
@@ -8,7 +8,7 @@
     "website": "https://andescafe.example"
   },
   {
-    "image": "images/limatambo-print-studio.webp",
+    "image": "images/optimized/limatambo-print-studio.webp",
     "name": "Limatambo Print Studio",
     "tagline": "Creative printing, branding, and design solutions for growing businesses.",
     "email": "contact@limatamboprint.example",
@@ -16,7 +16,7 @@
     "website": "https://limatamboprint.example"
   },
   {
-    "image": "images/verde-vivo.webp",
+    "image": "images/optimized/verde-vivo.webp",
     "name": "Verde Vivo",
     "tagline": "Plants, flowers, and thoughtful gifts for homes and offices.",
     "email": "info@verdevivo.example",
@@ -24,7 +24,7 @@
     "website": "https://verdevivo.example"
   },
   {
-    "image": "images/soluciones-digitales.webp",
+    "image": "images/optimized/soluciones-digitales.webp",
     "name": "Soluciones Digitales",
     "tagline": "Practical technology and digital services for local entrepreneurs.",
     "email": "team@solucionesdigitales.example",
@@ -32,7 +32,7 @@
     "website": "https://solucionesdigitales.example"
   },
   {
-    "image": "images/taller-norte.webp",
+    "image": "images/optimized/taller-norte.webp",
     "name": "Taller Norte",
     "tagline": "Reliable maintenance and repair services with a personal touch.",
     "email": "service@tallernorte.example",
@@ -40,7 +40,7 @@
     "website": "https://tallernorte.example"
   },
   {
-    "image": "images/estudioArco.webp",
+    "image": "images/optimized/estudioArco.webp",
     "name": "Estudio Arco",
     "tagline": "Architecture and interior design for residential and commercial spaces.",
     "email": "studio@estudioarco.example",
@@ -48,7 +48,7 @@
     "website": "https://estudioarco.example"
   },
   {
-    "image": "images/mercadoRaiz.webp",
+    "image": "images/optimized/mercadoRaiz.webp",
     "name": "Mercado Raíz",
     "tagline": "Everyday groceries and locally sourced products for neighborhood families.",
     "email": "hola@mercadoraiz.example",
@@ -56,7 +56,7 @@
     "website": "https://mercadoraiz.example"
   },
   {
-    "image": "images/centro-bienestar.webp",
+    "image": "images/optimized/centro-bienestar.webp",
     "name": "Centro Bienestar",
     "tagline": "Wellness services focused on helping people feel their best.",
     "email": "citas@centrobienestar.example",
