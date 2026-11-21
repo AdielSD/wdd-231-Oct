@@ -11,6 +11,12 @@ const weatherURL =
 const forecastURL =
     `https://api.openweathermap.org/data/2.5/forecast?lat=${latitude}&lon=${longitude}&appid=${apiKey}&units=metric`;
 
+
+//const iconCode = data.weather[0].icon;
+//const iconURL = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
+
+
+
 async function getWeather() {
     try {
         const response = await fetch(weatherURL);
@@ -26,15 +32,17 @@ async function getWeather() {
         const description = data.weather[0].description;
         const city = data.name;
         const windSpeed = (data.wind.speed * 3.6).toFixed(1);
+        const iconCode = data.weather[0].icon;
+        const iconURL = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
         
         
         currentWeather.innerHTML = `
         <h2>Current Weather</h2>
         <p>${city}</p>
+        <img src="${iconURL}" alt="${description}" width="100" height="100">
         <p>${temperature.toFixed(1)} °C</p>
         <p>Wind: ${windSpeed} km/h</p>
         <p>${description}</p>`;
-
 
 
         console.log(data);
@@ -69,9 +77,7 @@ async function getForecast() {
         const threeDayForecast = middayForecasts.slice(0, 3);
         
         console.log(threeDayForecast);
-
         console.log(data);
-
         console.log(middayForecasts);
 
 

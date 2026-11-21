@@ -292,10 +292,14 @@ h1 {
 }
 
 .call-to-action {
+    display: block;
+    margin: 0 auto;
     padding: 14px;
+    border: none;
     border-radius: 16px;
     background-color: var(--color-focus);
-    align-self: center;
+    
+
 }
 
 .call-to-action:hover {
@@ -313,11 +317,7 @@ span {
     text-align: center;
 }
 
-.cmt{
-    align-self: center;
-    padding: 2rem;
-    
-}
+
 
 .upcoming h2 {
     padding: 1rem;
@@ -392,6 +392,14 @@ span {
     padding: 1.5rem;
     border-radius: 12px;
     box-shadow: 0 3px 10px rgb(2 43 73 / 12%);
+    text-align: center;
+    align-items: center;
+}
+
+
+.currentW img {
+    display: block;
+    margin: 0 auto;
 }
 
 .currentW h2 {
@@ -503,8 +511,7 @@ footer {
     padding: 1.5rem;
 }
 
-.currentyear span,
 .cmt {
-    text-align: center ;
+    display: none;
 }
 
