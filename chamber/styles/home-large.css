@@ -41,6 +41,7 @@
     }
     
     footer {
+        display: flex;
         background-color: var(--color-dark);
         color: var(--text-inverse);
         flex-direction: row;
@@ -48,9 +49,15 @@
         align-items: flex-start;
     }
 
+    .information {
+        display: flex;
+        flex-direction:row;
+        justify-content: space-between;
+    }
+
 
     footer p,
-    h3{
+    footer h3{
     color: var(--text-inverse);}
     
     

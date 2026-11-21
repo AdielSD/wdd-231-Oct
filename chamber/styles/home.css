@@ -42,7 +42,6 @@
 
 html {
   scroll-behavior: smooth;
-  width: 100%;
 }
 
 main {
@@ -52,14 +51,11 @@ main {
 }
 
 body {
-  font-family: var(--font-body);
-  background-color: var(--color-background);
-  color: var(--text-primary);
-  line-height: 1.6;
-}
-body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--text-primary);
+    line-height: 1.6;
     margin: 0;
-    width: 100%;
     min-width: 320px;
 }
 
@@ -115,7 +111,6 @@ header {
   
    display: grid;
     grid-template-columns: 1fr 44px;
-    grid-column: span;
     padding: 5px 10px;
     align-items: center;
     border-bottom: solid 1px #ddd;
@@ -187,7 +182,7 @@ font-size: 2rem;
     display: block;
 }
 .navigation li.current {
-    background-color: var(--bg-primary);
+    background-color: var(--color-primary);
 }
 .navigation a:hover {
     background-color: var(--color-focus);
@@ -329,16 +324,136 @@ span {
     justify-self: center;
 }
 
+.upcoming {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.upcoming h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary);
+}
+
+.events-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.5rem;
+}
+
+.event-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-left: 5px solid var(--color-secondary);
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 3px 10px rgb(2 43 73 / 8%);
+}
+
+.event-date {
+    color: var(--color-tertiary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.event-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+}
+
+.event-card p {
+    color: var(--text-secondary);
+    margin-bottom: 0.75rem;
+}
+
+.event-card .event-location {
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+
+/* -------WEATHER SECTION------ */
+
+.weather {
+    display: grid;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.currentW {
+    background-color: var(--color-primary);
+    color: var(--text-inverse);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgb(2 43 73 / 12%);
+}
+
+.currentW h2 {
+    color: var(--text-inverse);
+    margin-bottom: 1rem;
+}
+
+.currentW p {
+    margin: 0.5rem 0;
+}
+
+.forecast {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.forecast-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 3px 10px rgb(2 43 73 / 8%);
+}
+
+.forecast-card h3 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.forecast-card p {
+    margin: 0.5rem 0;
+    color: var(--text-secondary);
+}
+
+
 /*-------FOOTER--------*/
 
 footer {
-    background-color: var(--color-border);
+    background-color: var(--color-dark);
     display: flex;
     flex-direction: column; 
     align-items: stretch;
     padding: 2rem;
     gap: 1.5rem;
 
+}
+
+.information {
+    background-color: var(--color-dark);
+    color: var(--text-inverse);
+    display: inline-block;
+    align-items:stretch;
+    padding: 1rem;
+    gap: 1.5rem;
+
+}
+
+.information h3,
+.information a {
+    color: var(--text-inverse);
 }
 
 .contact-info,.copyright {
@@ -386,5 +501,10 @@ footer {
 .copyright {
     align-self: center;
     padding: 1.5rem;
+}
+
+.currentyear span,
+.cmt {
+    text-align: center ;
 }
 

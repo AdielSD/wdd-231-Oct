@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title> Home | Limatambo Central Business Hub</title>
 
-    <link rel="stylesheet" href="styles/normalize.css">
+    <!--<link rel="stylesheet" href="styles/normalize.css">-->
     <link rel="stylesheet" href="styles/home.css">
     <link rel="stylesheet" href="styles/home-large.css">
  
 
-    <!---------- FAV ICON ---------->
+    <!-- FAV ICON -->
 
     <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
@@ -20,7 +20,7 @@
     <meta name="apple-mobile-web-app-title" content="Limatambo Hub" />
     <link rel="manifest" href="images/site.webmanifest" />
 
-    <!------------ META TAGS -------------->
+    <!-- META TAGS -->
     
     <meta property="og:title" content="Home | Limatambo Central Business Hub">
     <meta property="og:description"
@@ -38,6 +38,8 @@
 
 
     <script src="scripts/functional.js" defer></script>
+    <script src="scripts/weather.js" defer></script>
+    <script src="scripts/footer.js" defer></script>
    
    
 
@@ -92,21 +94,46 @@
 
         <span class="cmt">Connecting local businesses, entrepreneurs and opportunities.</span>
 
-        <section class="weather">
-            <div class="current"></div>
-            <div class="forecast"></div>
-        </section>
+    
 
         <section class="upcoming">
+            
+            <h2>Upcoming Events</h2>
+            
+            <div class="events-container">
+                
+                
+                <article class="event-card">
+                    <p class="event-date">November 25, 2026</p>
+                    <h3>Local Business Networking</h3>
+                    <p>Meet local entrepreneurs and build new business connections.</p>
+                    <p class="event-location">📍 Limatambo Business Center</p>
+                </article>
+                
+                <article class="event-card">
+                    <p class="event-date">December 2, 2026</p>
+                    <h3>Digital Marketing Workshop</h3>
+                    <p>Discover practical strategies to grow your business online.</p>
+                    <p class="event-location">📍 Community Conference Hall</p>
+                </article>
 
-            <h2>Upcoming events</h2>
+                <article class="event-card">
+                    <p class="event-date">December 10, 2026</p>
+                    <h3>Entrepreneurship Meetup</h3>
+                    <p>Share ideas, learn from others, and explore new opportunities.</p>
+                    <p class="event-location">📍 Limatambo Business Center</p>
+                </article>
+            </div>
+        </section>
+        
 
+        <section class="weather" aria-label="Local weather">
+            <div class="currentW" id="current-weather"></div>
+            <div class="forecast" id="weather-forecast"></div>
         </section>
 
 
-        <section class="business-directory">
-            <div id="cards"></div>
-        </section>
+        <div id="cards"></div>
 
     
        
@@ -114,7 +141,9 @@
     </main>
     <footer>
 
-        <div class="contact-info">
+        <div class="information">
+             <div class="contact-info">
+
             <h3>Contact Information</h3>
             <p>Limatambo Central Business Hub</p>
             <p>Av. República de Panamá 2450</p>
@@ -136,14 +165,18 @@
 
             <p>WDD 231</p>
             <p>Sephora Diaz</p>
-            <p> &copy; <span id="currentyear"></span> Limatambo Chamber of Commerce </p>
+            <p> &copy; <span class="currentyear" id="currentyear"></span> Limatambo Chamber of Commerce </p>
 
             <p id="lastModified">
                 Last modified:
             </p>
 
         </div>
-            
+        </div>
+
+
+       
+    
 
 
     </footer>
