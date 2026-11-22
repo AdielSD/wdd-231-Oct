@@ -208,18 +208,79 @@ h1 {
     text-align: center;
     padding: 2rem;
 }
+
+
+
+.hero {
+    position: relative;
+}
+
+.banner {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.hero-content h1 {
+    color:var(--color-surface);
+    padding: 1rem;
+    text-shadow: 4px 4px 8px #263238;
+}
+
+.call-to-action {
+    box-shadow: 4px 4px 8px #263238;
+    padding: 14px;
+    border-radius: 16px;
+    background-color: var(--color-focus);
+    color: var(--color-primary);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.call-to-action:hover {
+    background-color: var(--color-accent);
+    transition: background-color 0.3s ease;
+}
+
 /*----------CARDS----------*/
 
 
-#cards {
+
+/*---------- COMPANY SPOTLIGHT ----------*/
+
+.spotlight {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.spotlight h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+#spotlight-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 1.5rem;
-    padding-block: 2rem;
-    padding:1rem;
 }
 
-.business-card {
+/* INDIVIDUAL CARDS */
+
+#spotlight-cards .business-card {
     display: flex;
     flex-direction: column;
     background-color: var(--color-surface);
@@ -230,13 +291,12 @@ h1 {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.business-card:hover {
+#spotlight-cards .business-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 20px rgb(2 43 73 / 12%);
 }
 
-
-.business-card img {
+#spotlight-cards img {
     width: 100%;
     display: block;
     aspect-ratio: 16 / 8;
@@ -244,28 +304,26 @@ h1 {
     background-color: var(--color-background);
 }
 
-
-.business-card h2 {
+#spotlight-cards h2 {
     margin: 1.25rem 1.25rem 0.5rem;
     color: var(--color-primary);
     font-size: 1.25rem;
-    align-items: center;
 }
 
-.business-card p {
+#spotlight-cards p {
     margin: 0.35rem 1.25rem;
     color: var(--text-secondary);
     font-size: 0.9rem;
     overflow-wrap: anywhere;
 }
 
-.business-card p:nth-of-type(1) {
+#spotlight-cards p:nth-of-type(1) {
     margin-bottom: 1rem;
     color: var(--text-primary);
     line-height: 1.5;
 }
 
-.business-card a {
+#spotlight-cards a {
     display: block;
     margin: auto 1.25rem 1.25rem;
     padding: 0.75rem 1rem;
@@ -277,18 +335,66 @@ h1 {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.business-card a:hover {
+#spotlight-cards a:hover {
     background-color: var(--color-secondary);
     color: var(--color-primary);
 }
 
-.business-card a:focus-visible {
+#spotlight-cards a:focus-visible {
     outline: 3px solid var(--color-focus);
     outline-offset: 3px;
 }
 
-.business-directory {
-    min-height: 1100px;
+/* MEMBERSHIP LEVEL EFFECTS */
+
+#spotlight-cards .spotlight-card.gold {
+    border: 2px solid #D99A32;
+    box-shadow: 0 3px 12px rgb(217 154 50 / 20%);
+}
+
+#spotlight-cards .spotlight-card.gold:hover {
+    box-shadow: 0 8px 22px rgb(217 154 50 / 35%);
+}
+
+#spotlight-cards .spotlight-card.silver {
+    border: 2px solid #AEB8C2;
+    box-shadow: 0 3px 12px rgb(174 184 194 / 25%);
+}
+
+#spotlight-cards .spotlight-card.silver:hover {
+    box-shadow: 0 8px 22px rgb(174 184 194 / 40%);
+}
+
+/* MEMBERSHIP LABELS */
+
+.membership-label.gold {
+    background-color: #F8E7BD;
+    color: #684400;
+}
+
+.membership-label.silver {
+    background-color: #E5E9ED;
+    color: #394651;
+}   
+
+
+.membership-label {
+    align-self: flex-start;
+    margin: 1rem 1.25rem 0;
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.membership-label.gold {
+    background-color: #F8E7BD;
+    color: #684400;
+}
+
+.membership-label.silver {
+    background-color: #E5E9ED;
+    color: #394651;
 }
 
 .call-to-action {
@@ -415,6 +521,7 @@ span {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
+    align-content: start;
 }
 
 .forecast-card {
@@ -434,6 +541,13 @@ span {
 .forecast-card p {
     margin: 0.5rem 0;
     color: var(--text-secondary);
+}
+
+.forecast-card img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin: 0 auto;
 }
 
 

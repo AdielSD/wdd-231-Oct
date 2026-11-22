@@ -5,7 +5,8 @@
     "tagline": "Specialty coffee and freshly baked treats in the heart of the community.",
     "email": "hello@andescafe.example",
     "phone": "+51 999 000 001",
-    "website": "https://andescafe.example"
+    "website": "https://andescafe.example",
+    "membershipLevel": "Gold"
   },
   {
     "image": "images/optimized/limatambo-print-studio.webp",
@@ -13,7 +14,8 @@
     "tagline": "Creative printing, branding, and design solutions for growing businesses.",
     "email": "contact@limatamboprint.example",
     "phone": "+51 999 000 002",
-    "website": "https://limatamboprint.example"
+    "website": "https://limatamboprint.example",
+    "membershipLevel": "Silver"
   },
   {
     "image": "images/optimized/verde-vivo.webp",
@@ -21,7 +23,8 @@
     "tagline": "Plants, flowers, and thoughtful gifts for homes and offices.",
     "email": "info@verdevivo.example",
     "phone": "+51 999 000 003",
-    "website": "https://verdevivo.example"
+    "website": "https://verdevivo.example",
+    "membershipLevel": "Gold"
   },
   {
     "image": "images/optimized/soluciones-digitales.webp",
@@ -29,7 +32,8 @@
     "tagline": "Practical technology and digital services for local entrepreneurs.",
     "email": "team@solucionesdigitales.example",
     "phone": "+51 999 000 004",
-    "website": "https://solucionesdigitales.example"
+    "website": "https://solucionesdigitales.example",
+    "membershipLevel": "Bronze"
   },
   {
     "image": "images/optimized/taller-norte.webp",
@@ -37,7 +41,8 @@
     "tagline": "Reliable maintenance and repair services with a personal touch.",
     "email": "service@tallernorte.example",
     "phone": "+51 999 000 005",
-    "website": "https://tallernorte.example"
+    "website": "https://tallernorte.example",
+    "membershipLevel": "Silver"
   },
   {
     "image": "images/optimized/estudioArco.webp",
@@ -45,7 +50,8 @@
     "tagline": "Architecture and interior design for residential and commercial spaces.",
     "email": "studio@estudioarco.example",
     "phone": "+51 999 000 006",
-    "website": "https://estudioarco.example"
+    "website": "https://estudioarco.example",
+    "membershipLevel": "Gold"
   },
   {
     "image": "images/optimized/mercadoRaiz.webp",
@@ -53,7 +59,8 @@
     "tagline": "Everyday groceries and locally sourced products for neighborhood families.",
     "email": "hola@mercadoraiz.example",
     "phone": "+51 999 000 007",
-    "website": "https://mercadoraiz.example"
+    "website": "https://mercadoraiz.example",
+    "membershipLevel": "Silver"
   },
   {
     "image": "images/optimized/centro-bienestar.webp",
@@ -61,6 +68,7 @@
     "tagline": "Wellness services focused on helping people feel their best.",
     "email": "citas@centrobienestar.example",
     "phone": "+51 999 000 008",
-    "website": "https://centrobienestar.example"
+    "website": "https://centrobienestar.example",
+    "membershipLevel": "Bronze"
   }
 ]

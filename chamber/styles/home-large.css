@@ -44,6 +44,47 @@
         padding: 1rem;
     }
 
+    /*EVENTS*/ 
+
+    .upcoming {
+    padding: 2rem 2rem;
+}
+
+.events-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.event-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.event-card .event-location {
+    margin-top: auto;
+    padding-top: 1rem;
+}
+/* WEATHER */
+.weather {
+    grid-template-columns: 1fr 2fr;
+    align-items: stretch;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.forecast {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.spotlight {
+    max-width: 1200px;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
     /* FOOTER */
     footer {
         background-color: var(--color-dark);

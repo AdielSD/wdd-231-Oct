@@ -60,6 +60,7 @@ getWeather();
 
 //get forecast
 
+
 async function getForecast() {
     try {
         const response = await fetch(forecastURL);
@@ -75,21 +76,23 @@ async function getForecast() {
         });
 
         const threeDayForecast = middayForecasts.slice(0, 3);
-        
+
         console.log(threeDayForecast);
         console.log(data);
         console.log(middayForecasts);
-
 
         weatherForecast.innerHTML = threeDayForecast.map(forecast => {
             const date = new Date(forecast.dt_txt);
             const temperature = forecast.main.temp;
             const description = forecast.weather[0].description;
+            const icon = forecast.weather[0].icon;
+
             return `
             <article class="forecast-card">
-            <h3>${date.toLocaleDateString("en-US", { weekday: "long" })}</h3>
-            <p>${temperature.toFixed(1)} °C</p>
-            <p>${description}</p>
+                <h3>${date.toLocaleDateString("en-US", { weekday: "long" })}</h3>
+                <img src="https://openweathermap.org/img/wn/${icon}@2x.png" alt="${description}" width="64" height="64">
+                <p>${temperature.toFixed(1)} °C</p>
+                <p>${description}</p>
             </article>`;
         }).join("");
 

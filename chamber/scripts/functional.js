@@ -3,8 +3,6 @@
 const cardsContainer = document.querySelector("#cards");
 
 
-
-
 async function getData() {
     cardsContainer.classList.add("loading");
 
@@ -18,7 +16,7 @@ async function getData() {
         const businesses = await response.json();
         const fragment = document.createDocumentFragment();
 
-        businesses.slice(5).forEach((business, index) => {
+        businesses.slice(1).forEach((business, index) => {
             const card = document.createElement("article");
             card.classList.add("business-card");
 
