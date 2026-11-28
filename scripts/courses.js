@@ -1,4 +1,4 @@
-const courses = [
+export const courses = [
     {
         subject: 'CSE',
         number: 110,
@@ -143,3 +143,4 @@ function calculateCredits(courseArray) {
 
     totalCredit.textContent = `Total Credits: ${total}`;
 }
+
