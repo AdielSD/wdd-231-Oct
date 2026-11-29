@@ -47,48 +47,38 @@
     /*EVENTS*/ 
 
     .upcoming {
-    padding: 2rem 2rem;
-}
+    padding: 2rem 2rem; }
 
-.events-container {
-    grid-template-columns: repeat(3, 1fr);
+
+   .all {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
     gap: 2rem;
-}
-
-.event-card {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-}
-
-.event-card .event-location {
-    margin-top: auto;
-    padding-top: 1rem;
-}
-/* WEATHER */
-.weather {
-    grid-template-columns: 1fr 2fr;
-    align-items: stretch;
-    gap: 2rem;
-    padding: 2rem;
-}
-
-.forecast {
-    grid-template-columns: repeat(3, 1fr);
-}
-
-.spotlight {
     max-width: 1200px;
     margin: 0 auto;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2rem;
-    padding: 2rem;
+   }    
+
+   .join-layout {
+    flex: 2;
+    min-width: 0;
 }
+
+.membership-levels {
+    flex: 1;
+    min-width: 250px;
+}
+
+.membership-cards {
+    grid-template-columns: 1fr;
+}
+
 
     /* FOOTER */
     footer {
         background-color: var(--color-dark);
         color: var(--text-inverse);
+
     }
 
     .information {
@@ -116,4 +106,6 @@
     .contact-info a:hover {
         color: var(--color-focus);
     }
+
+
 }

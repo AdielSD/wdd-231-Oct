@@ -1,0 +1,14 @@
+
+/* THANK YOU PAGE */
+
+.thankyou-container {
+    width: 90%;
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}

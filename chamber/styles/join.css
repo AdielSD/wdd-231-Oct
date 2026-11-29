@@ -217,12 +217,11 @@ span {
 
 
 /* FORM */ 
-
-.all{
+.all {
     display: flex;
-    justify-content: space-around;
-    align-items: center;
+    flex-direction: column;
     padding: 1rem;
+    gap: 2rem;
 }
 
 .join-layout {
@@ -230,32 +229,117 @@ span {
 }
 
 fieldset {
-    padding: 2rem;
-}
-
-h2 {
-    text-align: center;
-    padding: .5rem;
-}
-
-.membership-levels {
-    padding: 1rem;
-}
-
-.membership-card{
     display: grid;
-    grid-template-columns: 1fr;
     gap: 1rem;
-}
-.membership-card {
-    background-color: white;
-    padding: 1rem;
+    padding: 1.5rem;
     margin-bottom: 1rem;
     border: 1px solid var(--color-border);
     border-radius: 8px;
 }
 
+fieldset label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
 
+fieldset input,
+fieldset select,
+fieldset textarea {
+    padding: 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    font: inherit;
+    width: 100%;
+}
+
+fieldset input:focus,
+fieldset select:focus,
+fieldset textarea:focus{
+    outline: 2px solid var(--color-focus) ;
+    border-color: var(--color-primary)
+}
+
+legend {
+    color: var(--color-primary);
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.join-layout {
+    padding: 1.5rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+}
+
+.membership-levels {
+    text-align: center;
+    padding: 1rem;
+}
+
+.membership-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.membership-card {
+    background-color: var(--color-surface);
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    gap: 1rem;
+    border-radius: 8px;
+}
+
+form input[type="submit"] {
+    background-color: var(--color-primary);
+    color: var(--text-inverse);
+    border: none;
+    border-radius: 6px;
+    padding: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+   
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-dark);
+}
+
+.membership-levels h2 {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.membership-card article {
+    gap: 1rem;
+    text-align: center;
+}
+.membership-cards button {
+    background-color: var(--color-secondary);
+    color: var(--color-dark);
+    
+    border: none;
+    border-radius: 6px;
+    padding: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+
+}
+.membership-cards button:hover {
+    background-color: var(--color-primary);
+    color: var(--text-inverse);
+}
 /*-------FOOTER--------*/
 
 footer {
