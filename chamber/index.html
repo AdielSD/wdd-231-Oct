@@ -72,7 +72,13 @@
 
     <main>
 
-        <form method="get" action="thankyou.html">
+        <h1> Join the chamber </h1>
+
+        <div class="all">
+
+            <div class="join-layout">
+
+             <form method="get" action="thankyou.html">
 
             <fieldset>
                 <legend>Personal information</legend>
@@ -103,11 +109,16 @@
                     name="organizationTitle"
                     title="Enter your organizational title"
                     autocomplete="organization-title"
-                    required>
+                    pattern="[A-Za-z -]{7,}">
                 </label>
 
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact information</legend>
+
                 <label>
-                    Email adress
+                    Email address
 
                     <input type="email"
                     name="email"
@@ -119,23 +130,100 @@
 
                 <label>
                     Phone number
-                    <input type="number"
-                    name="phoneNumber"
+                    <input type="tel"
+                    name="phone"
                     title="Please enter your phone number"
                     autocomplete="tel"
                     required>
                     
-                    
                 </label>
             
-
             </fieldset>
+
+
+            <fieldset>
+                <legend>Busines Information</legend>
+
+                <label>
+                    Business Name
+                    <input type="text"
+                    name="businessName"
+                    title="Enter your business name"
+                    autocomplete="organization"
+                    required>
+                </label>
+
+                <label>
+                    Business description 
+                    <textarea name="description" title="Describe your business">
+                        
+                    </textarea>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Membership level</legend>
+
+                <label>
+                    Select Your membership
+
+                    <select name="membership" required>
+                        <option value="">Choose a membership</option>
+                        <option value="np">NP membership</option>
+                        <option value="bronze">Bronze membership</option>
+                        <option value="silver">Silver membership</option>
+                        <option value="gold">Gold membership</option>
+
+                    </select>
+
+                </label>
+            </fieldset>
+
+            <input type="hidden"
+            name="timestamp"
+            id="timestamp"
+            >
+
+            <input type="submit" value="Join the chamber">
         </form>
 
+        </div>
 
+        <section class="membership-levels">
+            <h2>Membership levels</h2>
 
+             <article class="membership-card">
+                <h3>NP Membership</h3>
+                <p>For nonprofit organizations.</p>
+                <button type="button">View Benefits</button>
+            </article>
+            
+            <article class="membership-card">
+                 <h3>Bronze Membership</h3>
+                 <p>Essential benefits for growing businesses.</p>
+                 <button type="button">View Benefits</button>
+                </article>
+                
+                
+                <article class="membership-card">
+                    <h3>Silver Membership</h3>
+                    <p>More opportunities to connect and grow.</p>
+                    <button type="button">View Benefits</button>
+                </article>
+                
+                
+                <article class="membership-card">
+                    <h3>Gold Membership</h3>
+                    <p>Premium benefits and visibility.</p>
+                    <button type="button">View Benefits</button>
+                </article>
+            </div>
+        
+        </section>
+    
+    </div>
 
-
+        
     </main>
     <footer>
 
