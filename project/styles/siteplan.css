@@ -1,0 +1,127 @@
+:root {
+    /* Brand colors */
+    --olive: #5E8228;
+    --berry: #82286C;
+    --violet: #460F82;
+    --pale-green: #F7FFEB;
+    --soft-pink: #FFCFF3;
+
+    /* Theme */
+    --background: var(--pale-green);
+    --surface: #FFFFFF;
+    --surface-accent: var(--soft-pink);
+
+    /* Text */
+    --heading-color: var(--violet);
+    --text-color: #382B38;
+    --muted-text: #665866;
+
+    /* Interactive elements */
+    --button-bg: var(--violet);
+    --button-text: var(--pale-green);
+    --button-hover: var(--berry);
+
+    /* Details */
+    --border-color: var(--olive);
+    --radius: 12px;
+
+    /* Fonts */
+    --heading-font: "Coiny", system-ui;
+    --body-font: "Oxygen", sans-serif;
+}
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--background);
+    color: var(--text-color);
+    line-height: 1.6;
+    min-width: 320px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+
+}
+
+h1 {
+    color: var(--soft-pink);
+}
+
+main {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header {
+    background-color: var(--violet);
+    color: var(--soft-pink);
+    font-family: var(--heading-font);
+    text-align: center;
+    padding: 2rem;
+}
+
+.all {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 2px solid var(--olive);
+    border-radius: 16px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    text-indent: 0;
+}
+
+section {
+    background-color: var(--surface);
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 16px;
+    border-left: 6px solid var(--olive);
+}
+
+section h2 {
+    color: var(--violet);
+    margin-bottom: 1rem;
+}
+
+section p,
+section li {
+    margin-bottom: 0.75rem;
+}
+
+section:nth-child(even) {
+    background-color: var(--soft-pink);
+}
+
+.wireframe-img {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 1.5rem auto;
+    border: 2px solid var(--olive);
+    border-radius: var(--radius);
+    padding: 0.5rem;
+    background-color: var(--surface);
+    box-shadow: 0 4px 12px rgba(70, 15, 130, 0.12);
+}
